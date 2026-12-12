@@ -1,6 +1,6 @@
-// Default to light theme
-$primary-color: #3a3f58;
-$background-color: #f7f8fa;
+// Portfolio colors (light theme)
+$primary-color: #d8e2dc;
+$background-color: #f8edeb;
 $text-color: #333;
 
 // Set theme colors based on the color_scheme variable
@@ -37,10 +37,49 @@ body {
   padding: 0;
 }
 
+a {
+  color: $text-color;
+  text-decoration-color: darken($primary-color, 25%);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: darken($primary-color, 50%);
+}
+
 header, footer {
   padding: 10px 5px;
   background: $primary-color;
-  color: $background-color;
+  color: $text-color;
+}
+
+.navbar.text-white, footer.text-white {
+  color: $text-color !important;
+}
+
+.navbar .navbar-brand, .navbar .nav-link {
+  color: $text-color;
+}
+
+.navbar .navbar-brand:hover, .navbar .navbar-brand:focus,
+.navbar .nav-link:hover, .navbar .nav-link:focus,
+.navbar .nav-link.active {
+  color: $text-color;
+  text-decoration: underline;
+  text-decoration-color: darken($primary-color, 25%);
+  text-underline-offset: 0.2em;
+}
+
+.navbar .navbar-toggler {
+  color: $text-color;
+  border-color: rgba($text-color, 0.25);
+}
+
+@if $color_scheme != 'dark' {
+  .navbar .navbar-toggler-icon {
+    filter: brightness(0);
+    opacity: 0.75;
+  }
 }
 
 header {
@@ -71,10 +110,16 @@ footer {
 .btn {
   display: inline-block;
   padding: 10px 20px;
-  color: $background-color;
+  color: $text-color;
+  background-color: $primary-color;
   text-decoration: none;
   border-radius: 5px;
   transition: background 0.3s;
+}
+
+.btn:hover, .btn:focus-visible {
+  background-color: darken($primary-color, 6%);
+  color: $text-color;
 }
 
 .highlight {
@@ -188,7 +233,7 @@ footer {
 .back-arrow {
   display: inline-block;
   font-size: 1.1em;
-  color: #686d85; 
+  color: $text-color; 
   text-decoration: none;
   margin-bottom: 1em;
   font-weight: bold;
@@ -196,7 +241,7 @@ footer {
 }
 
 .back-arrow:hover {
-  color: #3a3f58; 
+  color: darken($primary-color, 50%); 
   transform: translateX(-4px);
 }
 
