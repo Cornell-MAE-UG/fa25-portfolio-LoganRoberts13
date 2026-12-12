@@ -1,6 +1,6 @@
 ---
 layout: essay
-title: Ethics in Safety Critical Systems
+title: MCAS and Engineering Ethics
 image: /assets/images/boeing-737-max.webp
 essay_pdf: ""
 ---
