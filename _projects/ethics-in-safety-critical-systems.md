@@ -12,6 +12,13 @@ In October 2018, Lion Air Flight 610 crashed, killing 189 people. Five months la
 
 A central issue was the Maneuvering Characteristics Augmentation System, or MCAS. Boeing introduced this automated flight control function to address handling changes associated from one angle-of-attack sensor at a time. An incorrect reading could cause MCAS to repeatedly command the aircraft’s nose downward.
 
+<figure style="margin: 1.5rem 0;">
+  <a href="{{ "/assets/images/mcas-diagram.webp" | relative_url }}" aria-label="Open the full-size MCAS diagram">
+    <img src="{{ "/assets/images/mcas-diagram.webp" | relative_url }}" alt="Diagram of the 737 MAX MCAS system, showing the angle-of-attack sensor, flight computer, and horizontal tail." style="display: block; width: 100%; height: auto;" />
+  </a>
+  <figcaption class="text-muted" style="font-size: 0.9rem; margin-top: 0.5rem;">How MCAS works on the 737 MAX. Graphic by Mark Nowlin / The Seattle Times.</figcaption>
+</figure>
+
 The decisions surrounding MCAS involved engineers, managers, regulators, and airlines. Using the Luegenbiehl framework, this essay examines their responsibilities to investigate risks, share important information, and put public safety first.
 
 ### Ethical Questions and Evidence
