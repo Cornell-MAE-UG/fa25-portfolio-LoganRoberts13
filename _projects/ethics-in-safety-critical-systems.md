@@ -1,7 +1,7 @@
 ---
 layout: essay
 title: Ethics in Safety Critical Systems
-image: /assets/images/essay.svg
+image: /assets/images/boeing-737-max.webp
 essay_pdf: ""
 ---
 
