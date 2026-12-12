@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">Essay document</title>
+  <rect width="400" height="400" rx="16" fill="#e9ebf1"/>
+  <path d="M118 66h116l52 52v216H118z" fill="#fff" stroke="#3a3f58" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M234 66v52h52" fill="#f7f8fa" stroke="#3a3f58" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M150 161h104M150 194h104M150 227h104M150 260h74" fill="none" stroke="#686d85" stroke-width="8" stroke-linecap="round"/>
+</svg>
