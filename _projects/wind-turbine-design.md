@@ -33,7 +33,7 @@ permalink: /projects/wind-turbine-design/
 </div>
 <figure><img src="{{ '/wind-turbine-design.png' | relative_url }}" alt="CAD model of the curved blade and its rectangular hub attachment"><figcaption>Final blade geometry with the mounting block at the root.</figcaption></figure>
 </div>
-<p class="role"><strong>My contribution</strong><br>I opened our team’s design presentation and explained how the expected wind speeds, blade dimensions and structural limits shaped our design goals.</p>
+<p class="role"><strong>My contribution</strong><br>I helped design the turbine blades and selected the wind speeds and braking loads we used to test the rotor in the wind tunnel.</p>
 
 <section>
 <h2>Choosing among 225 blade designs</h2>
