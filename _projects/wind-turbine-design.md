@@ -14,8 +14,7 @@ permalink: /projects/wind-turbine-design/
 .turbine .pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;align-items:center}
 .turbine figure {margin:0}
 .turbine img {display:block;width:100%;height:auto;background:white;border-radius:10px}
-.turbine .photos img {aspect-ratio:4/3;object-fit:cover}
-.turbine figcaption,.turbine .note {font-size:.93rem;color:#46574f;margin:.55rem 0 0}
+.turbine figcaption {font-size:.93rem;color:#46574f;margin:.55rem 0 0}
 .turbine .role {background:#d8e2dc;border-radius:10px;padding:1.1rem 1.4rem;margin:1.4rem 0}
 .turbine .label {font-weight:700;letter-spacing:.09em;font-size:.8rem;text-transform:uppercase}
 .turbine iframe {width:100%;height:76vh;border:0;margin-top:1rem}
@@ -48,11 +47,6 @@ permalink: /projects/wind-turbine-design/
 <section>
 <h2>Testing in the wind tunnel</h2>
 <p>We tested the rotor at 4, 5, 6 and 8 m/s. At each wind speed, we varied the braking torque and recorded the rotor speed once it stabilized. We multiplied torque by angular speed to calculate shaft power and used three measurements per condition to estimate the average and variation.</p>
-<div class="pair photos">
-<figure><img loading="lazy" src="{{ '/rotor-rig.jpg' | relative_url }}" alt="Side view of the torque brake inside its clear housing in the wind tunnel"><figcaption>Torque brake and shaft inside the tunnel.</figcaption></figure>
-<figure><img loading="lazy" src="{{ '/rotor-shaft.jpg' | relative_url }}" alt="Close-up of the flexible coupling between two sections of the test shaft"><figcaption>Flexible coupling that transmits torque to the brake.</figcaption></figure>
-</div>
-<p class="note">These equipment photos come from an earlier lab in the same course. The final blade is shown in the CAD model above.</p>
 </section>
 
 <section>
